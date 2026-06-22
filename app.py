@@ -573,4 +573,4 @@ def update_prices(n):
 h_buysell.register_callbacks(app, get_prices, TROY_OZ_TO_GRAM)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host='0.0.0.0',debug=True)
